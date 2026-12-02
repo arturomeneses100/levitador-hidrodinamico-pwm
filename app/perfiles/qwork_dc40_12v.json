@@ -1,0 +1,17 @@
+{
+  "nombre": "QWORK DC40 12V 800 L/h 5 m",
+  "descripcion": "Bomba sumergible brushless con driver interno. Puntos iniciales medidos con fuente regulable (prueba manual). Agregar mediciones para afinar la curva.",
+  "v_nominal": 12.0,
+  "v_max": 15.0,
+  "v_arranque": 7.5,
+  "h_min_ui": 10.0,
+  "h_max_ui": 30.0,
+  "metodo": "auto",
+  "rampa_sub": 2,
+  "rampa_baj": 4,
+  "rampa_t": 20,
+  "puntos": [
+    {"v": 11.5, "h_cm": 10.0, "nota": "fuente regulable, prueba manual (altura aproximada)", "fecha": "2026-12-01", "medido_v": true},
+    {"v": 14.25, "h_cm": 25.0, "nota": "fuente regulable 14.0-14.5 V, prueba manual (altura aproximada)", "fecha": "2026-12-01", "medido_v": true}
+  ]
+}

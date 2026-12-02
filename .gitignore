@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Datos locales de la aplicacion
+app/config.json
+app/config.json.tmp
+app/registros/
+*.csv
+# CCS PIC C Compiler
+*.hex
+*.cof
+*.err
+*.lst
+*.sym
+*.esym
+*.xsym
+*.tre
+*.sta
+*.cod
+*.mcs
+*.ccspjt.bak
+# Binario de pruebas del firmware en PC
+levitador_fw_host
+levitador_fw_host.exe
+# IDE
+.vscode/
+.idea/
